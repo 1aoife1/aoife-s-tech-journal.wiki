@@ -1,0 +1,11 @@
+What are the types of cache in the processor and what do they do?:
+
+*There are 3 types of cache, the L1 cache that is extremely fast but incapable to store large amounts of data, the L2 cache which is larger but slower, and the L3 cache, which is designed to increase the productivity of L1 and L2*
+
+What is the difference between a CPU and a GPU? How do they process information differently?
+
+*The GPU processes data faster because it can break it down into smaller tasks and do them all at the same time. The CPU, while supported by the GPU preforms all the tasks needed for the computer's software to run*
+
+What are three different things used to cool processors?
+
+*Water, Air, Thermal Paste*
