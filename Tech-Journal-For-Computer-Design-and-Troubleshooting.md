@@ -4,4 +4,4 @@ BIOS: BIOS (Basic Input/Output System) is firmware embedded in a computer's moth
 
 Difference Between Thin Client and Desktop Workstation (Thick Client): Thin clients are lightweight computers that rely on a central server for processing, while desktop workstations (thick clients) have their own processing power and storage. Thin clients are often used for remote access, whereas workstations handle local tasks and may have higher performance.
 
-Important Factors for Selecting a Power Supply: When selecting a power supply for a computer, consider wattage (to meet component power requirements), efficiency (higher is better for energy savings), connectors (to support components like GPU and drives), quality (reliable brands), and modularity (ability to detach unused cables for cleaner builds).
+Important Factors for Selecting a Power Supply: When selecting a power supply for a computer, important things to consider is wattage, efficiency, connectors (to support components like GPU and drives), and modularity (ability to detach unused cables for cleaner builds).
