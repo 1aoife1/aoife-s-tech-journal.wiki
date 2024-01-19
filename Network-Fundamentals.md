@@ -1,1 +1,0 @@
-This is my tech journal for Network Fundamentals.
